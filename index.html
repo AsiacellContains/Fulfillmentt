@@ -1,0 +1,1010 @@
+<!DOCTYPE html>
+<html lang="en" >
+<head>
+  <meta charset="UTF-8">
+  <title>HTML</title>
+  
+
+</head>
+<body>
+<!-- partial:index.partial.html -->
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>نظام الإحالات - Teenagers1XBETBot</title>
+    <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@300;400;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        :root {
+            --primary: #3498db;
+            --primary-dark: #2980b9;
+            --secondary: #2c3e50;
+            --success: #27ae60;
+            --warning: #f39c12;
+            --danger: #e74c3c;
+            --light: #f8f9fa;
+            --dark: #343a40;
+            --gradient-start: #1a2a6c;
+            --gradient-mid: #b21f1f;
+            --gradient-end: #1a2a6c;
+        }
+        
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Tajawal', sans-serif;
+            background: linear-gradient(135deg, var(--gradient-start), var(--gradient-mid), var(--gradient-end));
+            color: #333;
+            line-height: 1.6;
+            min-height: 100vh;
+            padding: 20px;
+            background-attachment: fixed;
+            background-size: 400% 400%;
+            animation: gradientBG 15s ease infinite;
+        }
+        
+        @keyframes gradientBG {
+            0% { background-position: 0% 50%; }
+            50% { background-position: 100% 50%; }
+            100% { background-position: 0% 50%; }
+        }
+        
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+        
+        header {
+            background: rgba(44, 62, 80, 0.9);
+            color: white;
+            padding: 20px;
+            border-radius: 15px;
+            margin-bottom: 30px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+            text-align: center;
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            position: relative;
+            overflow: hidden;
+        }
+        
+        header::before {
+            content: "";
+            position: absolute;
+            top: -50%;
+            left: -50%;
+            width: 200%;
+            height: 200%;
+            background: radial-gradient(circle, rgba(255,255,255,0.1) 0%, rgba(255,255,255,0) 70%);
+            pointer-events: none;
+        }
+        
+        header h1 {
+            font-size: 2.5rem;
+            margin-bottom: 10px;
+            color: #fff;
+            text-shadow: 0 2px 5px rgba(0, 0, 0, 0.5);
+            position: relative;
+            z-index: 2;
+        }
+        
+        header p {
+            font-size: 1.2rem;
+            opacity: 0.9;
+            max-width: 800px;
+            margin: 0 auto;
+            position: relative;
+            z-index: 2;
+        }
+        
+        .logo {
+            font-size: 3rem;
+            margin-bottom: 15px;
+            color: var(--primary);
+            position: relative;
+            z-index: 2;
+        }
+        
+        .main-content {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 25px;
+            margin-bottom: 30px;
+        }
+        
+        @media (min-width: 768px) {
+            .main-content {
+                grid-template-columns: 1fr 1fr;
+            }
+        }
+        
+        .card {
+            background: rgba(255, 255, 255, 0.95);
+            border-radius: 15px;
+            padding: 25px;
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(0, 0, 0, 0.05);
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .card::before {
+            content: "";
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            height: 5px;
+            background: linear-gradient(90deg, var(--primary), var(--success));
+        }
+        
+        .card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 15px 35px rgba(0, 0, 0, 0.3);
+        }
+        
+        .card h2 {
+            color: var(--secondary);
+            margin-bottom: 20px;
+            padding-bottom: 15px;
+            border-bottom: 2px solid var(--primary);
+            font-size: 1.8rem;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+        
+        .card h2 i {
+            color: var(--primary);
+        }
+        
+        .form-group {
+            margin-bottom: 20px;
+            position: relative;
+        }
+        
+        .form-group label {
+            display: block;
+            margin-bottom: 8px;
+            font-weight: 500;
+            color: var(--dark);
+        }
+        
+        .form-control {
+            width: 100%;
+            padding: 12px 15px;
+            border: 2px solid #ddd;
+            border-radius: 10px;
+            font-size: 1rem;
+            font-family: 'Tajawal', sans-serif;
+            transition: all 0.3s;
+            background: rgba(255, 255, 255, 0.8);
+        }
+        
+        .form-control:focus {
+            border-color: var(--primary);
+            outline: none;
+            box-shadow: 0 0 0 3px rgba(52, 152, 219, 0.2);
+            background: white;
+        }
+        
+        .btn {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 8px;
+            padding: 12px 25px;
+            background: var(--primary);
+            color: white;
+            border: none;
+            border-radius: 10px;
+            cursor: pointer;
+            font-size: 1rem;
+            font-weight: 700;
+            font-family: 'Tajawal', sans-serif;
+            transition: all 0.3s ease;
+            text-align: center;
+            box-shadow: 0 4px 10px rgba(52, 152, 219, 0.3);
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .btn::after {
+            content: "";
+            position: absolute;
+            top: -50%;
+            left: -50%;
+            width: 200%;
+            height: 200%;
+            background: rgba(255, 255, 255, 0.1);
+            transform: rotate(30deg);
+            transition: all 0.6s;
+        }
+        
+        .btn:hover::after {
+            transform: rotate(30deg) translate(20%, 20%);
+        }
+        
+        .btn:hover {
+            background: var(--primary-dark);
+            transform: translateY(-2px);
+            box-shadow: 0 6px 15px rgba(52, 152, 219, 0.4);
+        }
+        
+        .btn:active {
+            transform: translateY(1px);
+        }
+        
+        .btn-success {
+            background: var(--success);
+            box-shadow: 0 4px 10px rgba(46, 204, 113, 0.3);
+        }
+        
+        .btn-success:hover {
+            background: #219653;
+            box-shadow: 0 6px 15px rgba(46, 204, 113, 0.4);
+        }
+        
+        .referral-link {
+            display: flex;
+            margin-top: 20px;
+            border-radius: 10px;
+            overflow: hidden;
+            box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+        }
+        
+        .referral-link input {
+            flex: 1;
+            border-radius: 0;
+            border: none;
+            padding: 12px 15px;
+            background: #f1f9ff;
+        }
+        
+        .referral-link .btn {
+            border-radius: 0;
+            padding: 12px 20px;
+            border-left: 1px solid rgba(255,255,255,0.3);
+        }
+        
+        .stats-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 15px;
+            margin-top: 20px;
+        }
+        
+        .stat-card {
+            background: rgba(52, 152, 219, 0.1);
+            border-radius: 10px;
+            padding: 15px;
+            text-align: center;
+            border: 1px solid rgba(52, 152, 219, 0.2);
+            transition: transform 0.3s;
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .stat-card:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+        }
+        
+        .stat-card::before {
+            content: "";
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            height: 4px;
+            background: var(--primary);
+        }
+        
+        .stat-card .number {
+            font-size: 2.5rem;
+            font-weight: 700;
+            color: var(--primary);
+            margin-bottom: 5px;
+            text-shadow: 0 2px 3px rgba(0,0,0,0.1);
+        }
+        
+        .stat-card .label {
+            font-size: 0.9rem;
+            color: var(--secondary);
+            font-weight: 500;
+        }
+        
+        .referrals-list {
+            max-height: 300px;
+            overflow-y: auto;
+            margin-top: 20px;
+            border-radius: 10px;
+            border: 1px solid #eee;
+            background: white;
+            box-shadow: inset 0 2px 5px rgba(0,0,0,0.05);
+        }
+        
+        .referral-item {
+            padding: 15px;
+            border-bottom: 1px solid #eee;
+            display: flex;
+            align-items: center;
+            transition: background 0.3s;
+        }
+        
+        .referral-item:hover {
+            background: #f9f9f9;
+        }
+        
+        .referral-item:last-child {
+            border-bottom: none;
+        }
+        
+        .referral-item .avatar {
+            width: 40px;
+            height: 40px;
+            background: linear-gradient(135deg, var(--primary), var(--primary-dark));
+            color: white;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin-left: 15px;
+            font-weight: 700;
+            flex-shrink: 0;
+        }
+        
+        .referral-item .info {
+            flex: 1;
+        }
+        
+        .referral-item .name {
+            font-weight: 700;
+            margin-bottom: 3px;
+            color: var(--secondary);
+        }
+        
+        .referral-item .date {
+            font-size: 0.9rem;
+            color: #777;
+        }
+        
+        footer {
+            text-align: center;
+            padding: 25px;
+            color: white;
+            margin-top: 30px;
+            background: rgba(0, 0, 0, 0.3);
+            border-radius: 15px;
+            font-size: 1rem;
+            backdrop-filter: blur(5px);
+            border: 1px solid rgba(255,255,255,0.1);
+        }
+        
+        .how-it-works {
+            margin-top: 30px;
+            background: rgba(255, 255, 255, 0.95);
+            border-radius: 15px;
+            padding: 25px;
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .how-it-works::before {
+            content: "";
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            height: 5px;
+            background: linear-gradient(90deg, var(--success), var(--primary));
+        }
+        
+        .how-it-works h2 {
+            color: var(--secondary);
+            margin-bottom: 20px;
+            padding-bottom: 15px;
+            border-bottom: 2px solid var(--primary);
+            font-size: 1.8rem;
+            text-align: center;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 10px;
+        }
+        
+        .steps {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+            margin-top: 20px;
+        }
+        
+        .step {
+            text-align: center;
+            padding: 25px 20px;
+            border-radius: 10px;
+            background: rgba(255, 255, 255, 0.8);
+            border: 1px solid rgba(52, 152, 219, 0.2);
+            transition: transform 0.3s;
+            position: relative;
+            overflow: hidden;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+        }
+        
+        .step:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+        }
+        
+        .step .number {
+            background: linear-gradient(135deg, var(--primary), var(--primary-dark));
+            color: white;
+            width: 50px;
+            height: 50px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin: 0 auto 15px;
+            font-weight: 700;
+            font-size: 1.5rem;
+            box-shadow: 0 5px 10px rgba(52, 152, 219, 0.3);
+        }
+        
+        .step h3 {
+            color: var(--secondary);
+            margin-bottom: 10px;
+            font-size: 1.3rem;
+        }
+        
+        .step p {
+            color: #555;
+            font-size: 0.95rem;
+        }
+        
+        .bot-info {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin-top: 20px;
+            padding: 15px;
+            background: rgba(255, 255, 255, 0.2);
+            border-radius: 10px;
+            max-width: 400px;
+            margin: 20px auto 0;
+            backdrop-filter: blur(5px);
+            border: 1px solid rgba(255,255,255,0.2);
+        }
+        
+        .bot-info img {
+            width: 60px;
+            height: 60px;
+            border-radius: 50%;
+            margin-left: 15px;
+            border: 3px solid white;
+            box-shadow: 0 3px 10px rgba(0,0,0,0.2);
+        }
+        
+        .bot-info .name {
+            font-size: 1.5rem;
+            font-weight: 700;
+            color: white;
+            text-shadow: 0 2px 3px rgba(0,0,0,0.3);
+        }
+        
+        .alert {
+            padding: 15px;
+            border-radius: 10px;
+            margin-bottom: 20px;
+            display: none;
+            position: relative;
+            overflow: hidden;
+            backdrop-filter: blur(5px);
+        }
+        
+        .alert::before {
+            content: "";
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            height: 4px;
+        }
+        
+        .alert-success {
+            background: rgba(46, 204, 113, 0.2);
+            border: 1px solid var(--success);
+            color: var(--success);
+        }
+        
+        .alert-success::before {
+            background: var(--success);
+        }
+        
+        .alert-danger {
+            background: rgba(231, 76, 60, 0.2);
+            border: 1px solid var(--danger);
+            color: var(--danger);
+        }
+        
+        .alert-danger::before {
+            background: var(--danger);
+        }
+        
+        .alert i {
+            margin-left: 8px;
+        }
+        
+        /* تخصيص شريط التمرير */
+        .referrals-list::-webkit-scrollbar {
+            width: 8px;
+        }
+        
+        .referrals-list::-webkit-scrollbar-track {
+            background: #f1f1f1;
+            border-radius: 10px;
+        }
+        
+        .referrals-list::-webkit-scrollbar-thumb {
+            background: var(--primary);
+            border-radius: 10px;
+        }
+        
+        .referrals-list::-webkit-scrollbar-thumb:hover {
+            background: #2980b9;
+        }
+        
+        .user-info {
+            display: flex;
+            align-items: center;
+            margin-bottom: 20px;
+            background: rgba(52, 152, 219, 0.05);
+            padding: 15px;
+            border-radius: 10px;
+            border-left: 4px solid var(--primary);
+        }
+        
+        .user-avatar {
+            width: 70px;
+            height: 70px;
+            background: linear-gradient(135deg, var(--primary), var(--primary-dark));
+            color: white;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin-left: 15px;
+            font-size: 2rem;
+            font-weight: 700;
+            flex-shrink: 0;
+            box-shadow: 0 5px 15px rgba(52, 152, 219, 0.3);
+        }
+        
+        .user-details {
+            flex: 1;
+        }
+        
+        .user-name {
+            font-size: 1.5rem;
+            font-weight: 700;
+            margin-bottom: 5px;
+            color: var(--secondary);
+        }
+        
+        .user-code {
+            background: rgba(52, 152, 219, 0.1);
+            padding: 5px 10px;
+            border-radius: 5px;
+            font-size: 0.9rem;
+            display: inline-block;
+            font-weight: 500;
+        }
+        
+        .no-referrals {
+            text-align: center;
+            padding: 30px;
+            color: #777;
+            font-style: italic;
+        }
+        
+        .pulse {
+            animation: pulse 2s infinite;
+        }
+        
+        @keyframes pulse {
+            0% { box-shadow: 0 0 0 0 rgba(52, 152, 219, 0.7); }
+            70% { box-shadow: 0 0 0 10px rgba(52, 152, 219, 0); }
+            100% { box-shadow: 0 0 0 0 rgba(52, 152, 219, 0); }
+        }
+        
+        .glow {
+            animation: glow 1.5s ease-in-out infinite alternate;
+        }
+        
+        @keyframes glow {
+            from { box-shadow: 0 0 5px rgba(255,255,255,0.5), 0 0 10px rgba(52, 152, 219, 0.5); }
+            to { box-shadow: 0 0 10px rgba(255,255,255,0.8), 0 0 20px rgba(52, 152, 219, 0.8); }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header class="glow">
+            <div class="logo">
+                <i class="fas fa-share-alt"></i>
+            </div>
+            <h1>نظام الإحالات لروبوت Teenagers1XBET</h1>
+            <p>أنشئ رابط إحالة خاص بك واربح عند كل شخص ينضم عبر الرابط الخاص بك</p>
+            
+            <div class="bot-info">
+                <div class="name">@Teenagers1XBETBot</div>
+                <img src="https://cdn-icons-png.flaticon.com/512/2111/2111644.png" alt="Bot Logo">
+            </div>
+        </header>
+        
+        <div class="alert alert-success" id="successAlert">
+            <i class="fas fa-check-circle"></i> تم نسخ رابط الإحالة بنجاح!
+        </div>
+        
+        <div class="alert alert-danger" id="errorAlert">
+            <i class="fas fa-exclamation-circle"></i> يرجى إدخال اسم المستخدم أولاً
+        </div>
+        
+        <div class="main-content">
+            <div class="card">
+                <h2><i class="fas fa-user-plus"></i> إنشاء رابط الإحالة</h2>
+                <div class="form-group">
+                    <label for="username">اسم المستخدم:</label>
+                    <input type="text" id="username" class="form-control" placeholder="ادخل اسمك هنا">
+                </div>
+                
+                <button class="btn pulse" onclick="generateReferralLink()">
+                    <i class="fas fa-link"></i> إنشاء رابط الإحالة
+                </button>
+                
+                <div class="referral-link" id="referralLinkContainer" style="display: none;">
+                    <input type="text" id="referralLink" class="form-control" readonly>
+                    <button class="btn btn-success" onclick="copyReferralLink()">
+                        <i class="fas fa-copy"></i> نسخ
+                    </button>
+                </div>
+                
+                <div class="stats-grid" id="statsContainer" style="display: none;">
+                    <div class="stat-card">
+                        <div class="number" id="referralsCount">0</div>
+                        <div class="label">عدد الإحالات</div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="number" id="activeReferrals">0</div>
+                        <div class="label">إحالات نشطة</div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="number" id="todayReferrals">0</div>
+                        <div class="label">إحالات اليوم</div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="number" id="totalEarnings">0</div>
+                        <div class="label">إجمالي الأرباح</div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="card">
+                <h2><i class="fas fa-chart-line"></i> إحالاتك</h2>
+                
+                <div class="user-info" id="userInfo" style="display: none;">
+                    <div class="user-avatar" id="userAvatar">U</div>
+                    <div class="user-details">
+                        <div class="user-name" id="userName">اسم المستخدم</div>
+                        <div class="user-code">كود الإحالة: <span id="referralCode">XXXXXX</span></div>
+                    </div>
+                </div>
+                
+                <div class="referrals-list" id="referralsList">
+                    <div class="no-referrals">لا توجد إحالات حتى الآن</div>
+                </div>
+                
+                <div style="text-align: center; margin-top: 20px;">
+                    <button class="btn btn-success" onclick="shareReferral()">
+                        <i class="fas fa-share-alt"></i> مشاركة رابط الإحالة
+                    </button>
+                </div>
+            </div>
+        </div>
+        
+        <div class="how-it-works">
+            <h2><i class="fas fa-question-circle"></i> كيف يعمل النظام؟</h2>
+            <div class="steps">
+                <div class="step">
+                    <div class="number">1</div>
+                    <h3>أنشئ حسابك</h3>
+                    <p>ادخل اسم المستخدم الخاص بك لإنشاء رابط الإحالة الفريد</p>
+                </div>
+                <div class="step">
+                    <div class="number">2</div>
+                    <h3>شارك الرابط</h3>
+                    <p>شارك رابط الإحالة الخاص بك مع أصدقائك عبر التليجرام أو وسائل التواصل</p>
+                </div>
+                <div class="step">
+                    <div class="number">3</div>
+                    <h3>انضم عبر الرابط</h3>
+                    <p>عندما ينضم شخص إلى الروبوت عبر رابطك، يتم تسجيل الإحالة لك</p>
+                </div>
+                <div class="step">
+                    <div class="number">4</div>
+                    <h3>احصل على المكافآت</h3>
+                    <p>احصل على أرباح أو مكافآت مقابل كل إحالة ناجحة</p>
+                </div>
+            </div>
+        </div>
+        
+        <footer>
+            <p>نظام تتبع الإحالات لروبوت Teenagers1XBET - تم التطوير خصيصاً لتلبية متطلباتك</p>
+            <p>جميع الحقوق محفوظة &copy; 2023</p>
+        </footer>
+    </div>
+
+    <script>
+        // بيانات الإحالات (في تطبيق حقيقي، ستأتي هذه البيانات من قاعدة بيانات)
+        let referralsData = [];
+        
+        // توليد رابط الإحالة
+        function generateReferralLink() {
+            const usernameInput = document.getElementById('username');
+            const username = usernameInput.value.trim();
+            
+            if (!username) {
+                document.getElementById('errorAlert').style.display = 'block';
+                setTimeout(() => {
+                    document.getElementById('errorAlert').style.display = 'none';
+                }, 3000);
+                return;
+            }
+            
+            // توليد كود إحالة فريد
+            const referralCode = generateReferralCode();
+            const referralLink = `https://t.me/Teenagers1XBETBot?start=ref_${referralCode}`;
+            
+            // عرض رابط الإحالة
+            document.getElementById('referralLink').value = referralLink;
+            document.getElementById('referralLinkContainer').style.display = 'flex';
+            document.getElementById('statsContainer').style.display = 'grid';
+            document.getElementById('userInfo').style.display = 'flex';
+            
+            // تحديث معلومات المستخدم
+            document.getElementById('userName').textContent = username;
+            document.getElementById('userAvatar').textContent = username.charAt(0);
+            document.getElementById('referralCode').textContent = referralCode;
+            
+            // تحديث قائمة الإحالات
+            updateReferralsList();
+            
+            // حفظ البيانات في localStorage
+            saveUserData(username, referralCode);
+        }
+        
+        // توليد كود إحالة عشوائي
+        function generateReferralCode() {
+            const chars = 'ABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789';
+            let code = '';
+            for (let i = 0; i < 6; i++) {
+                code += chars.charAt(Math.floor(Math.random() * chars.length));
+            }
+            return code;
+        }
+        
+        // نسخ رابط الإحالة
+        function copyReferralLink() {
+            const referralLink = document.getElementById('referralLink');
+            referralLink.select();
+            document.execCommand('copy');
+            
+            // إظهار رسالة النجاح
+            document.getElementById('successAlert').style.display = 'block';
+            setTimeout(() => {
+                document.getElementById('successAlert').style.display = 'none';
+            }, 3000);
+        }
+        
+        // مشاركة رابط الإحالة
+        function shareReferral() {
+            const referralLink = document.getElementById('referralLink').value;
+            if (referralLink) {
+                if (navigator.share) {
+                    navigator.share({
+                        title: 'انضم إلى روبوت Teenagers1XBET عبر رابط الإحالة الخاص بي',
+                        text: 'انضم إلى الروبوت واحصل على مكافآت!',
+                        url: referralLink
+                    })
+                    .then(() => console.log('تمت المشاركة بنجاح'))
+                    .catch(error => console.log('حدث خطأ في المشاركة', error));
+                } else {
+                    alert('رابط الإحالة الخاص بك:\n' + referralLink + '\n\nيمكنك نسخه ومشاركته مع أصدقائك');
+                }
+            } else {
+                alert('يرجى إنشاء رابط الإحالة أولاً');
+            }
+        }
+        
+        // تحديث قائمة الإحالات
+        function updateReferralsList() {
+            const referralsList = document.getElementById('referralsList');
+            
+            if (referralsData.length === 0) {
+                referralsList.innerHTML = '<div class="no-referrals">لا توجد إحالات حتى الآن</div>';
+            } else {
+                referralsList.innerHTML = '';
+                
+                referralsData.forEach(referral => {
+                    const referralItem = document.createElement('div');
+                    referralItem.className = 'referral-item';
+                    referralItem.innerHTML = `
+                        <div class="avatar">${referral.avatar}</div>
+                        <div class="info">
+                            <div class="name">${referral.name}</div>
+                            <div class="date">انضم في: ${referral.date}</div>
+                        </div>
+                    `;
+                    referralsList.appendChild(referralItem);
+                });
+            }
+            
+            // تحديث الإحصائيات
+            updateStats();
+        }
+        
+        // تحديث الإحصائيات
+        function updateStats() {
+            document.getElementById('referralsCount').textContent = referralsData.length;
+            document.getElementById('activeReferrals').textContent = Math.floor(referralsData.length * 0.8);
+            document.getElementById('todayReferrals').textContent = getTodayReferralsCount();
+            document.getElementById('totalEarnings').textContent = referralsData.length * 5;
+        }
+        
+        // الحصول على عدد إحالات اليوم
+        function getTodayReferralsCount() {
+            const today = new Date().toLocaleDateString('ar-EG');
+            return referralsData.filter(r => r.date === today).length;
+        }
+        
+        // محاكاة إضافة إحالة جديدة (في تطبيق حقيقي سيتم هذا من خلال البوت)
+        function addRandomReferral() {
+            if (!document.getElementById('userName').textContent) return;
+            
+            const names = ['محمد أحمد', 'أحمد خالد', 'سارة محمد', 'فاطمة علي', 'يوسف حسن', 'نورا كامل'];
+            const today = new Date().toLocaleDateString('ar-EG');
+            
+            const newReferral = {
+                name: names[Math.floor(Math.random() * names.length)],
+                date: today,
+                avatar: names[Math.floor(Math.random() * names.length)].charAt(0)
+            };
+            
+            referralsData.unshift(newReferral);
+            
+            // تحديث الواجهة
+            updateReferralsList();
+            
+            // إظهار إشعار
+            showNewReferralNotification(newReferral.name);
+        }
+        
+        // إظهار إشعار بإحالة جديدة
+        function showNewReferralNotification(name) {
+            const notification = document.createElement('div');
+            notification.className = 'alert alert-success';
+            notification.innerHTML = `<i class="fas fa-user-plus"></i> إحالة جديدة! ${name} انضم عبر رابطك`;
+            notification.style.position = 'fixed';
+            notification.style.bottom = '20px';
+            notification.style.right = '20px';
+            notification.style.left = '20px';
+            notification.style.maxWidth = '500px';
+            notification.style.margin = '0 auto';
+            notification.style.zIndex = '1000';
+            notification.style.display = 'block';
+            notification.style.animation = 'fadeIn 0.5s';
+            
+            document.body.appendChild(notification);
+            
+            setTimeout(() => {
+                notification.style.animation = 'fadeOut 0.5s';
+                setTimeout(() => {
+                    document.body.removeChild(notification);
+                }, 500);
+            }, 3000);
+            
+            // إضافة أنيميشن
+            const style = document.createElement('style');
+            style.innerHTML = `
+                @keyframes fadeIn {
+                    from { opacity: 0; transform: translateY(20px); }
+                    to { opacity: 1; transform: translateY(0); }
+                }
+                @keyframes fadeOut {
+                    from { opacity: 1; transform: translateY(0); }
+                    to { opacity: 0; transform: translateY(20px); }
+                }
+            `;
+            document.head.appendChild(style);
+        }
+        
+        // حفظ بيانات المستخدم في localStorage
+        function saveUserData(username, referralCode) {
+            const userData = {
+                username,
+                referralCode,
+                timestamp: new Date().getTime()
+            };
+            localStorage.setItem('referralUserData', JSON.stringify(userData));
+        }
+        
+        // تحميل بيانات المستخدم من localStorage
+        function loadUserData() {
+            const userData = JSON.parse(localStorage.getItem('referralUserData'));
+            if (userData) {
+                document.getElementById('username').value = userData.username;
+                document.getElementById('referralLink').value = `https://t.me/Teenagers1XBETBot?start=ref_${userData.referralCode}`;
+                document.getElementById('referralLinkContainer').style.display = 'flex';
+                document.getElementById('statsContainer').style.display = 'grid';
+                document.getElementById('userInfo').style.display = 'flex';
+                document.getElementById('userName').textContent = userData.username;
+                document.getElementById('userAvatar').textContent = userData.username.charAt(0);
+                document.getElementById('referralCode').textContent = userData.referralCode;
+                
+                // تحميل بيانات الإحالات (محاكاة)
+                loadReferralsData();
+            }
+        }
+        
+        // تحميل بيانات الإحالات (محاكاة)
+        function loadReferralsData() {
+            const names = ['محمد أحمد', 'أحمد خالد', 'سارة محمد', 'فاطمة علي', 'يوسف حسن', 'نورا كامل'];
+            const dates = [
+                new Date().toLocaleDateString('ar-EG'),
+                new Date(Date.now() - 86400000).toLocaleDateString('ar-EG'),
+                new Date(Date.now() - 172800000).toLocaleDateString('ar-EG'),
+                new Date(Date.now() - 259200000).toLocaleDateString('ar-EG')
+            ];
+            
+            for (let i = 0; i < 6; i++) {
+                referralsData.push({
+                    name: names[Math.floor(Math.random() * names.length)],
+                    date: dates[Math.floor(Math.random() * dates.length)],
+                    avatar: names[Math.floor(Math.random() * names.length)].charAt(0)
+                });
+            }
+            
+            updateReferralsList();
+        }
+        
+        // تمكين إدخال اسم المستخدم عند الضغط على Enter
+        document.getElementById('username').addEventListener('keypress', function(e) {
+            if (e.key === 'Enter') {
+                generateReferralLink();
+            }
+        });
+        
+        // تحميل بيانات المستخدم عند بدء التشغيل
+        document.addEventListener('DOMContentLoaded', function() {
+            loadUserData();
+            
+            // محاكاة إضافة إحالات جديدة كل 30 ثانية
+            setInterval(addRandomReferral, 30000);
+        });
+    </script>
+</body>
+</html>
+<!-- partial -->
+  
+</body>
+</html>
